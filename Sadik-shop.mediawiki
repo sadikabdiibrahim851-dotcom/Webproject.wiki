@@ -1,0 +1,177 @@
+Create a complete, modern, professional Android E-Commerce Shopping App.
+
+PROJECT NAME: Sadiik Shop
+
+OBJECTIVE:
+Build a fully functional Android shopping application where customers can browse products, search items, add products to cart, place orders, and make payments.
+
+TECHNOLOGY:
+
+- Android Studio
+- Kotlin
+- Jetpack Compose
+- Material Design 3
+- Firebase Authentication
+- Firebase Firestore Database
+- Firebase Storage
+- MVVM Architecture
+
+APP DESIGN:
+
+- Modern professional UI/UX
+- Premium design
+- Blue, black, and white color scheme
+- Responsive layouts for Android phones
+- Smooth animations
+- Dark Mode and Light Mode
+- Bottom Navigation Bar
+- Professional splash screen
+- App logo: Sadiik Shop
+
+CUSTOMER FEATURES:
+
+1. Authentication
+
+- User Registration
+- Login
+- Logout
+- Forgot Password
+- Google Sign-In
+
+2. Home Screen
+
+- Search bar
+- Promotional banners
+- Featured products
+- Categories
+- New arrivals
+- Best-selling products
+- Discount products
+
+3. Product Categories
+
+- Smartphones
+- Computers and Laptops
+- Electronics
+- Clothing
+- Shoes
+- Accessories
+- Home Appliances
+
+4. Product Details
+
+- Product images
+- Product name
+- Price
+- Discount price
+- Product description
+- Available stock
+- Product ratings
+- Add to Cart button
+- Buy Now button
+
+5. Shopping Cart
+
+- Add products
+- Remove products
+- Increase or decrease quantity
+- Calculate total price
+- Checkout
+
+6. Checkout
+
+- Customer name
+- Phone number
+- Address
+- Delivery location
+- Order summary
+- Payment method selection
+
+7. Payment Methods
+
+- Cash on Delivery
+- Telebirr
+- CBE Birr
+- Bank Transfer
+
+8. Order Management
+
+- Place orders
+- View order history
+- Track order status
+- Pending
+- Processing
+- Shipped
+- Delivered
+- Cancelled
+
+9. Customer Profile
+
+- Profile photo
+- Full name
+- Phone number
+- Email
+- Delivery address
+- Edit profile
+
+ADMIN PANEL:
+
+Create a secure admin dashboard with the following features:
+
+- Admin login
+- Add new products
+- Edit products
+- Delete products
+- Upload product images
+- Manage product categories
+- Manage customers
+- Manage orders
+- Update order status
+- Manage discounts
+- View sales reports
+- View total revenue
+- View total products
+- View total customers
+- View pending orders
+
+DATABASE:
+Use Firebase Firestore with collections:
+
+- users
+- products
+- categories
+- orders
+- cart
+- reviews
+
+SECURITY:
+
+- Secure Firebase Authentication
+- Firebase Security Rules
+- Role-based access control
+- Admin-only dashboard
+- Validate all user inputs
+- Protect customer data
+- Prevent unauthorized product and order modifications
+
+DELIVERABLES:
+
+- Complete Android Studio project
+- Fully functional Kotlin source code
+- Jetpack Compose UI
+- Firebase configuration instructions
+- Database structure
+- All required screens
+- Navigation system
+- Reusable components
+- Error handling
+- Loading indicators
+- Empty states
+- APK build instructions
+
+IMPORTANT:
+Do not create only a UI prototype.
+Build a complete functional application.
+Do not use fake buttons.
+All navigation and functionality must work.
+Generate the project step by step with complete files and explain how to run it in Android Studio.
